@@ -1,0 +1,191 @@
+@font-face {
+    font-family: Gilroy;
+    src: url(./Fonts/PPNeueMachina_\ Light.ttf);
+}
+
+@font-face {
+    font-family: Paris;
+    src: url(./Fonts/Gilroy-Regular.ttf);
+}
+
+@font-face {
+    font-family: Olympic;
+    src: url(./Fonts/Paris2024-Variable.ttf);
+}
+
+@font-face {
+    font-family: HvD Old;
+    src: url(./Fonts/HvDTrial_Pluto-CondMedium-BF6486959ef15a3.otf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scrollbar-width: none;
+    /* user-select: none; */
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    width: 100%;
+    height: 100%;
+    background-color: #000;
+}
+
+#main {
+    width: 100%;
+    height: 100vh;
+    /* background-color: #212121; */
+}
+
+#back {
+    width: 100%;
+    height: 100vh;
+}
+
+#back img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#top {
+    pointer-events: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    /* background-color: #000000d8; */
+}
+
+#workingarea {
+    position: relative;
+    margin: 0 auto;
+    width: 80%;
+    max-width: 1920px;
+    height: 100vh;
+    /* border: 1px solid #fff; */
+}
+
+#nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 10%;
+    margin-top: 2vw;
+    /* border-bottom: 2px solid #bebbbb; */
+    padding: 30px 0;
+}
+
+#nav img {
+    height: 60px;
+}
+
+#nleft,
+#nright {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+#nav a {
+    pointer-events: all;
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1px;
+    font-weight: 600;
+    font-family: "Paris";
+}
+
+#hero {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translate(0%, -50%);
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    /* height: 100px; */
+    /* background-color: crimson; */
+}
+
+#heroleft {
+    min-width: 50%;
+    /* height: 100px; */
+    /* background-color: lightseagreen; */
+}
+
+#heroleft .elem {
+    position: relative;
+    overflow: hidden;
+    height: 5vw;
+    line-height: 2.2rem;
+    /* background-color: crimson; */
+}
+
+#heroleft .elem h1:nth-child(1) {
+    top: 0;
+}
+
+#heroleft .elem h1 {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    font-family: Gilroy;
+    line-height: 1.1;
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: -3px;
+    font-size: 5vw;
+}
+
+#heroleft button {
+    pointer-events: all;
+    margin-top: 5vw;
+    padding: .8vw 1vw;
+    font-size: 1.6vw;
+    border: none;
+    font-weight: 600;
+    letter-spacing: -1px;
+    font-family: Olympic;
+}
+
+#heroright {
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    color: #fff;
+    font-family: Paris;
+    /* background-color: crimson; */
+}
+
+#heroright #imagediv {
+    width: 100%;
+    height: 120px;
+    margin-bottom: 30px;
+    margin-top: 20px;
+    background-image: url(https://images.unsplash.com/photo-1493704099487-36e3c0412f6e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDUwfHx8ZW58MHx8fHx8);
+    background-size: cover;
+    background-position: center;
+}
+
+#heroright p {
+    text-align: start;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+#heroright p:nth-child(3) {
+    margin-bottom: 50px;
+}
